@@ -14,8 +14,8 @@ export const siteConfig: SiteConfig = {
 		"辰星的个人博客，记录我的开发项目、自托管服务、老设备折腾和学习笔记。",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh-CN', 'ja', etc.
 	themeColor: {
-		hue: 290, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
-		fixed: true, // Hide the theme color picker for visitors
+		hue: 95, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
+		fixed: false, // Hide the theme color picker for visitors
 	},
 	banner: {
 		enable: false,
@@ -62,7 +62,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "辰星 | Edwin 3J | HLmidi",
-	bio: "The stars across the sky pale in comparison to you | 漫天星辰都不及你",
+	bio: "The stars across the sky pale in comparison to you\n漫天星辰都不及你",
 	links: [
 		// {
 		// 	name: "Twitter",
