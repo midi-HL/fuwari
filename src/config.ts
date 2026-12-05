@@ -8,10 +8,10 @@ import type {
 import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
-	title: "Wer Blog",
-	subtitle: "Ciallo～(∠・ω< )⌒★",
+	title: "辰星的博客",
+	subtitle: "记录开发、自托管与折腾日常",
 	description:
-		"记录技术成长路上的思考与实践，分享编程开发、技术探索和问题解决的心得体会。在这里，你可以找到实用的技术教程、开发经验总结、以及各种有趣的技术发现。让我们一起在代码的世界里不断学习，持续进步。",
+		"辰星的个人博客，记录我的开发项目、自托管服务、老设备折腾和学习笔记。",
 	lang: "zh_CN", // Language code, e.g. 'en', 'zh-CN', 'ja', etc.
 	themeColor: {
 		hue: 290, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
@@ -52,46 +52,17 @@ export const navBarConfig: NavBarConfig = {
 		},
 		LinkPreset.About,
 		{
-			name: "工具",
-			url: "#",
-			external: false,
-			children: [
-				{
-					name: "封面图生成",
-					url: "/cover-generator/",
-					external: false,
-				},
-			],
-		},
-		{
-			name: "其他",
-			url: "#",
-			external: false,
-			children: [
-				{
-					name: "常用脚本&资源",
-					url: "/scripts/",
-					external: false,
-				},
-				{
-					name: "用药感受",
-					url: "/sleep/",
-					external: false,
-				},
-				{
-					name: "状态",
-					url: "https://stats.uptimerobot.com/YVPkaXtQOH",
-					external: true,
-				},
-			],
+			name: "网盘",
+			url: "http://xg-2.frp.one:25244/",
+			external: true,
 		},
 	],
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/favicon.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Yy",
-	bio: "The only way to do great is to love what you do.",
+	avatar: "assets/images/avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	name: "辰星 | Edwin 3J | HLmidi",
+	bio: "The stars across the sky pale in comparison to you | 漫天星辰都不及你",
 	links: [
 		// {
 		// 	name: "Twitter",
@@ -106,14 +77,19 @@ export const profileConfig: ProfileConfig = {
 		// 	url: "https://store.steampowered.com",
 		// },
 		{
-			name: "GitHub",
-			icon: "fa6-brands:github",
-			url: "https://github.com/yyhhkya",
+			name: "Telegram",
+			icon: "fa6-brands:telegram",
+			url: "https://t.me/Edwin_hlcx",
 		},
 		{
-			name: "Mail",
-			icon: "fa6-solid:envelope",
-			url: "mailto:i@hiwer.cn",
+			name: "GitHub",
+			icon: "fa6-brands:github",
+			url: "https://github.com/midi-HL",
+		},
+		{
+			name: "Bilibili",
+			icon: "fa6-brands:bilibili",
+			url: "https://space.bilibili.com/577919254",
 		},
 	],
 };

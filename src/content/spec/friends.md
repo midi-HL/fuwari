@@ -1,34 +1,20 @@
-## 📌申请要求
+## 📌 申请友链
 
-跟我熟的可忽略~
+欢迎交换友链，要求很简单：
 
-### 基本条件
-
-- 正规付费域名（拒绝免费域名）
-- 网站内容合法合规
-- 运营满3个月且近1个月有更新记录
-- 原创内容占比≥60%且内容相对丰富
-- 文章数≥10篇
+- 有自己的博客，内容原创为主
+- 网站能正常访问
 
 ### 交换流程
 
-1. 先添加本站友链（名称/链接 见文末）
-2. [提交PR](https://github.com/yyhhkya/fuwari/blob/main/src/friends_data.ts)
-3. 7个工作日内审核回复（基本上是秒审核😘）
+1. 先把本站加到你的友链里（本站信息见文末）
+2. 到 GitHub 仓库 [midi-HL/fuwari](https://github.com/midi-HL/fuwari) 的 `src/friends_data.ts` 提一个 PR，或者直接在 Telegram 私聊我：[@Edwin_hlcx](https://t.me/Edwin_hlcx)
+3. 我看到后就会加上，一般不会拖太久
 
-### 拒绝情形
+## 💌 本站信息
 
-- 违反中国法律法规
-- 内容涉及敏感政治议题
-
-### 违规处理
-
-发现违规立即删除
-
-## 💌本站信息
-
-- **博客名称：** Wer Blog
-- **博客地址：** https://blog.isyyo.com
-- **头像地址：** https://blog.isyyo.com/favicon/logo.png
-- **简介：** The only way to do great is to love what you do.
-- **联系邮箱：** i@hiwer.cn
+- **博客名称：** 辰星的博客
+- **博客地址：** http://xg-2.frp.one:18901
+- **头像地址：** http://xg-2.frp.one:18901/favicon/logo.png
+- **简介：** The stars across the sky pale in comparison to you | 漫天星辰都不及你
+- **联系方式：** Telegram [@Edwin_hlcx](https://t.me/Edwin_hlcx)
