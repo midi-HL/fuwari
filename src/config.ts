@@ -50,11 +50,6 @@ export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
 		LinkPreset.Archive,
-		{
-			name: "友情链接",
-			url: "/friends/",
-			external: false,
-		},
 		LinkPreset.About,
 		{
 			name: "网盘",
