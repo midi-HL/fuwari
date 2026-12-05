@@ -52,6 +52,11 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{
+			name: "项目",
+			url: "/projects/",
+			external: false,
+		},
+		{
 			name: "网盘",
 			url: "http://xg-2.frp.one:25244/",
 			external: true,
