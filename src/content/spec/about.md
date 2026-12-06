@@ -13,7 +13,7 @@
 - **AI 工具链与桥接服务**：PicoClaw 自研分叉版（跑在自己手机服务器上的 AI 助手平台）、muse-bridge（Muse 聊天桥，带 Telegram 接入和 OpenAI 兼容 API）、Telegram MCP 服务（给 AI agent 用的全功能 Telegram 客户端）、Edge TTS 的 MCP 服务——核心思路是让 AI 帮我管服务器、处理日常杂活
 - **Android 与可穿戴**：Sticker Studio（把 Telegram 贴纸离线导入 WhatsApp，已提交 F-Droid 收录）、腕上画廊（小米手环/手表快应用：看图、壁纸表盘、音乐遥控）、MyuneMusic 的 Android 与 Android TV 移植、Moonlight 串流的 VR 改造版
 - **自托管与老设备**：一台闲置手机改的 24 小时在线小服务器，上面跑着我大部分服务；旧 Chromebook 刷系统、老设备再利用、整机备份与恢复流程，都是日常课题
-- **这个博客和网盘**：博客的部署工作流见[第一篇文章](/posts/hello/)；我的文件放在自建的 [OpenList 网盘](http://xg-2.frp.one:25244/) 里
+- **这个博客和网盘**：博客的部署工作流见[第一篇文章](/posts/hello/)；我的文件放在自建的 [OpenList 网盘](https://hldrive.kdns.fr/) 里
 
 ## 编程喜好
 

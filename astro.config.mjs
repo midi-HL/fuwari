@@ -28,7 +28,7 @@ import cloudflare from "@astrojs/cloudflare";
 
 // https://astro.build/config
 export default defineConfig({
-    site: "http://xg-2.frp.one:18901/",
+    site: "https://hlmidi.kdns.fr/",
     base: "/",
     trailingSlash: "always",
 

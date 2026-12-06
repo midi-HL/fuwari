@@ -58,7 +58,7 @@ export const navBarConfig: NavBarConfig = {
 		},
 		{
 			name: "网盘",
-			url: "http://xg-2.frp.one:25244/",
+			url: "https://hldrive.kdns.fr/",
 			external: true,
 		},
 	],
