@@ -1,22 +1,22 @@
 ---
 import { Icon } from "astro-icon/components";
-import { siteConfig } from "../config";
+import { Image } from "astro:assets";
 import MainGridLayout from "../layouts/MainGridLayout.astro";
 import { projects } from "../projects_data";
 ---
 
-<MainGridLayout title="实验室" description="辰星做过的公开项目">
+<MainGridLayout title="项目" description="辰星做的软件和公开项目">
 	<div class="flex flex-col gap-4">
 		<div class="card-base p-6 md:p-8">
 			<div class="flex items-center gap-2">
 				<div
 					class="h-8 w-8 rounded-lg bg-[var(--primary)] flex items-center justify-center text-white dark:text-black/70"
 				>
-					<Icon name="material-symbols:science" class="text-[1.5rem]" />
+					<Icon name="material-symbols:folder-open" class="text-[1.5rem]" />
 				</div>
-				<h1 class="text-2xl font-bold text-black dark:text-white">实验室</h1>
+				<h1 class="text-2xl font-bold text-black dark:text-white">项目</h1>
 			</div>
-			<p class="mt-4 text-75">成型的项目，点开直接跳去 GitHub。</p>
+			<p class="mt-4 text-75">我做的软件和项目，点开直接跳去 GitHub。</p>
 		</div>
 
 		{
@@ -25,31 +25,45 @@ import { projects } from "../projects_data";
 					href={project.url}
 					target="_blank"
 					rel="noopener noreferrer"
-					class="card-base flex flex-col w-full rounded-[var(--radius-large)] overflow-hidden relative group transition p-6 md:p-9"
+					class="card-base flex flex-col w-full rounded-[var(--radius-large)] overflow-hidden relative group transition"
 				>
-					<div class="flex items-center gap-2 mb-3">
-						<span class="font-bold text-2xl md:text-3xl text-90 group-hover:text-[var(--primary)] transition">
-							{project.name}
-						</span>
-						{project.pinned && (
-							<span class="flex items-center gap-0.5 text-[var(--primary)] text-sm font-bold shrink-0">
-								<Icon
-									name="material-symbols:push-pin"
-									class="text-xl text-[var(--primary)]"
-									title="置顶项目"
-								/>
-								置顶
+					{project.image && (
+						<div class="w-full overflow-hidden">
+							<Image
+								src={project.image}
+								alt={project.name}
+								class="w-full aspect-[16/9] object-cover object-top group-hover:scale-[1.02] transition duration-300"
+							/>
+						</div>
+					)}
+					<div class="p-6 md:p-9 flex flex-col">
+						<div class="flex items-center gap-2 mb-1">
+							<span class="font-bold text-2xl md:text-3xl text-90 group-hover:text-[var(--primary)] transition">
+								{project.name}
 							</span>
-						)}
-						<Icon
-							name="material-symbols:open-in-new-rounded"
-							class="text-xl text-[var(--primary)] opacity-0 group-hover:opacity-100 transition shrink-0"
-						/>
-					</div>
-					<div class="text-75 mb-3.5">{project.description}</div>
-					<div class="flex items-center gap-2 text-sm text-black/50 dark:text-white/50">
-						<span class="inline-block w-3 h-3 rounded-full bg-[var(--primary)]" />
-						{project.language}
+							{project.pinned && (
+								<span class="flex items-center gap-0.5 text-[var(--primary)] text-sm font-bold shrink-0">
+									<Icon
+										name="material-symbols:push-pin"
+										class="text-xl text-[var(--primary)]"
+										title="置顶项目"
+									/>
+									置顶
+								</span>
+							)}
+							<Icon
+								name="material-symbols:open-in-new-rounded"
+								class="text-xl text-[var(--primary)] opacity-0 group-hover:opacity-100 transition shrink-0"
+							/>
+						</div>
+						<div class="text-sm text-black/40 dark:text-white/40 mb-3">
+							midi-HL/{project.repo}
+						</div>
+						<p class="text-75 leading-relaxed mb-4">{project.about}</p>
+						<div class="flex items-center gap-2 text-sm text-black/50 dark:text-white/50 mt-auto">
+							<span class="inline-block w-3 h-3 rounded-full bg-[var(--primary)]" />
+							{project.language}
+						</div>
 					</div>
 				</a>
 			))
